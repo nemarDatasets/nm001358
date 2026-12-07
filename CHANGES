@@ -1,2 +1,5 @@
+1.0.1 2026-12-07
+  - Corrected the README task inventory to match the deposited tree: removed task-walkingpractice as a deposited task (the paper practice/adaptation trials are now described as protocol context only and marked as not deposited; practice-trial recordings are absent from the upstream participant archives as separate recordings) and stated the deposited tasks and counts (task-walkingperturbation: 350 BDF; task-staticcalibration: 39 BDF). No recordings were changed.
+
 1.0.0 2026-12-07
   - Initial BIDS-EMG 24-bit BDF conversion of all raw 2000 Hz 16-channel Cometa PicoEMG recordings across all 34 participants (17 CP, 17 TD) from Dryad dataset 10.5061/dryad.1ns1rn8x2 (v5).
