@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ashwini Sansare": {
+      "orcid": "0000-0002-3218-1649",
+      "affiliations": [
+        {
+          "name": "University of Delaware",
+          "identifier": "https://ror.org/01sbq1a82",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hendrik Reimann": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.1ns1rn8x2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2022.977032",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001358",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001358",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Neuromotor control of walking balance in individuals with cerebral palsy",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "4.56 GB (391 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains continuous 2000 Hz, 16-channel bilateral lower-limb and trunk surface electromyography (sEMG) from 34 participants: 17 ambulatory individuals with spastic diplegic or hemiplegic cerebral palsy (GMFCS I-II) and 17 age- and sex-matched typically developing controls. Participants walked on a self-paced split-belt treadmill in a domed virtual-reality corridor with intermittent frontal-plane visual fall perturbations. Recordings also include practice/adaptation blocks and quiet-standing calibration trials. The data were converted to BIDS-EMG from the original Dryad deposit.",
+  "methods_description": "Wireless Cometa PicoEMG sensors with bipolar Ag/AgCl hydrogel electrodes were placed per SENIAM guidelines over 8 bilateral lower-limb and trunk muscles. Signals were sampled at 2000 Hz through a Measurement Computing USB-2533 analog interface, scaled to SI volts, and stored as 24-bit BDF. Tasks were walking with visual perturbations, walking practice, and static calibration.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Cerebral Palsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002547"
+    },
+    {
+      "term": "walking balance"
+    },
+    {
+      "term": "visual perturbation"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "treadmill walking"
+    },
+    {
+      "term": "sEMG"
+    }
+  ],
+  "source_hash": "ae080039e72ed62a1c7ef3da38adf6cc0ac90ca338ab2dcb11e45fe3cd049829"
+}
