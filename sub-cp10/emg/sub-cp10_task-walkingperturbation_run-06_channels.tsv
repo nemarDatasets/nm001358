@@ -1,0 +1,17 @@
+name	type	units	sampling_frequency	reference	target_muscle	description	status
+L_BF	EMG	uV	2000	BipolarHydrogel	Left biceps femoris	Left biceps femoris surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_BF	EMG	uV	2000	BipolarHydrogel	Right biceps femoris	Right biceps femoris surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_ES	EMG	uV	2000	BipolarHydrogel	Left erector spinae	Left erector spinae surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_ES	EMG	uV	2000	BipolarHydrogel	Right erector spinae	Right erector spinae surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_rectus	EMG	uV	2000	BipolarHydrogel	Left rectus femoris	Left rectus femoris surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_rectus	EMG	uV	2000	BipolarHydrogel	Right rectus femoris	Right rectus femoris surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_GM	EMG	uV	2000	BipolarHydrogel	Left gluteus medius	Left gluteus medius surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_GM	EMG	uV	2000	BipolarHydrogel	Right gluteus medius	Right gluteus medius surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_TFL	EMG	uV	2000	BipolarHydrogel	Left tensor fasciae latae	Left tensor fasciae latae surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_TFL	EMG	uV	2000	BipolarHydrogel	Right tensor fasciae latae	Right tensor fasciae latae surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_TA	EMG	uV	2000	BipolarHydrogel	Left tibialis anterior	Left tibialis anterior surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_TA	EMG	uV	2000	BipolarHydrogel	Right tibialis anterior	Right tibialis anterior surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_Gastroc	EMG	uV	2000	BipolarHydrogel	Left gastrocnemius medialis	Left gastrocnemius medialis surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_Gastroc	EMG	uV	2000	BipolarHydrogel	Right gastrocnemius medialis	Right gastrocnemius medialis surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+L_Pero	EMG	uV	2000	BipolarHydrogel	Left peroneus longus	Left peroneus longus surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good
+R_Pero	EMG	uV	2000	BipolarHydrogel	Right peroneus longus	Right peroneus longus surface EMG (Cometa PicoEMG, SENIAM bipolar hydrogel Ag/AgCl)	good

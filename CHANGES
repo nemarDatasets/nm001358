@@ -1,0 +1,2 @@
+1.0.0 2026-12-07
+  - Initial BIDS-EMG 24-bit BDF conversion of all raw 2000 Hz 16-channel Cometa PicoEMG recordings across all 34 participants (17 CP, 17 TD) from Dryad dataset 10.5061/dryad.1ns1rn8x2 (v5).

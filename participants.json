@@ -1,0 +1,26 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "sex": {
+    "Description": "Biological sex recorded in upstream subjectSettings.txt",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "group": {
+    "Description": "Study cohort from Sansare et al. (2022, Frontiers in Human Neuroscience)",
+    "Levels": {
+      "CP": "Individual with spastic diplegic or hemiplegic cerebral palsy (GMFCS level I or II)",
+      "TD": "Age- and sex-matched typically developing control participant"
+    }
+  },
+  "affected_side": {
+    "Description": "More affected lower-limb side (hemiplegic/self-identified in CP; non-dominant leg in TD per subjectSettings.txt)",
+    "Levels": {
+      "left": "Left lower extremity",
+      "right": "Right lower extremity"
+    }
+  }
+}

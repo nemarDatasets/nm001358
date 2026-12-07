@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Trial block onset relative to start of continuous QTM recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Trial block duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Experimental locomotor or calibration condition",
+    "Levels": {
+      "static_calibration_pose": "Quiet standing anatomical calibration trial prior to treadmill walking blocks",
+      "walking_visual_perturbation_block": "Continuous self-paced treadmill walking block in virtual reality with intermittent frontal-plane visual fall perturbations vs. sham washout periods"
+    },
+    "LongName": "Event category"
+  }
+}

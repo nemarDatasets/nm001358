@@ -1,0 +1,32 @@
+{
+  "Name": "Neuromotor control of walking balance in individuals with cerebral palsy",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Ashwini Sansare",
+    "Hendrik Reimann"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The studies involving human participants were reviewed and approved by the University of Delaware Institutional Review Board. Written informed consent to participate in this study was provided by the participants or their legal guardian/next of kin."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fnhum.2022.977032"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.1ns1rn8x2",
+      "DOI": "10.5061/dryad.1ns1rn8x2",
+      "Version": "5"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

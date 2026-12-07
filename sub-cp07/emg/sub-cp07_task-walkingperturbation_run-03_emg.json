@@ -1,0 +1,23 @@
+{
+  "TaskName": "walkingperturbation",
+  "Manufacturer": "Cometa",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 142.055,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Bipolar 30 x 24 mm Covidien Kendall hydrogel Ag/AgCl surface electrodes placed per SENIAM guidelines over 16 bilateral lower-limb and trunk muscles (Sansare et al., 2022).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 16,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Self-paced treadmill walking (~2 min + 15 s ramp-up) in a domed virtual-reality corridor with intermittent frontal-plane visual fall perturbations (45 deg/s^2 for 600 ms) and sham washout periods.",
+  "ManufacturersModelName": "PicoEMG wireless sensors via Measurement Computing USB-2533 DAQ (1000 V/V analog output)",
+  "InstitutionName": "University of Delaware",
+  "HardwareFilters": "n/a"
+}

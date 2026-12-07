@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Bipolar wireless surface EMG sensor electrode configuration"
+  },
+  "target_muscle": {
+    "Description": "Target lower-limb or trunk skeletal muscle recorded per SENIAM placement"
+  }
+}
