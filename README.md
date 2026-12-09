@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001358-blue)](https://doi.org/10.82901/nemar.nm001358)
+
 # Neuromotor control of walking balance in individuals with cerebral palsy
 
 ## Overview
