@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neuromotor control of walking balance in individuals with cerebral palsy",
-  "description": "This dataset contains continuous 2000 Hz, 16-channel bilateral lower-limb and trunk surface electromyography (sEMG) from 34 participants: 17 ambulatory individuals with spastic diplegic or hemiplegic cerebral palsy (GMFCS I-II) and 17 age- and sex-matched typically developing controls. Participants walked on a self-paced split-belt treadmill in a virtual-reality corridor with intermittent frontal-plane visual fall perturbations, and quiet-standing calibration trials were also recorded. The data are a BIDS-EMG conversion of a Dryad deposit and are intended for studying neuromotor control of walking balance.",
-  "methods_description": "Wireless Cometa PicoEMG sensors with bipolar Ag/AgCl hydrogel electrodes were placed per SENIAM guidelines over 8 muscles per side. Signals were sampled at 2000 Hz via analog acquisition and stored as 24-bit BDF. Participants walked on a self-paced split-belt treadmill in a domed virtual-reality environment with visual perturbations, plus static standing calibration trials.",
+  "description": "This dataset contains continuous 2000 Hz, 16-channel bilateral lower-limb and trunk surface electromyography (sEMG) from 34 participants: 17 ambulatory individuals with spastic diplegic or hemiplegic cerebral palsy (GMFCS I-II) and 17 age- and sex-matched typically developing controls. Participants walked on a self-paced split-belt treadmill in a domed virtual-reality corridor while intermittent frontal-plane visual fall perturbations were delivered. Quiet-standing calibration trials are also included. The data were converted to BIDS-EMG from a Dryad deposit to study neuromotor control of walking balance.",
+  "methods_description": "Wireless Cometa PicoEMG sensors with bipolar Ag/AgCl hydrogel electrodes, placed per SENIAM guidelines, recorded 16 bilateral lower-limb and trunk muscles. Signals were sampled at 2000 Hz via a Measurement Computing USB-2533 analog input within a Qualisys Track Manager setup. They were converted to 24-bit BDF. Participants walked on a self-paced split-belt treadmill in a virtual-reality corridor with visual fall perturbations, plus static standing calibration trials.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,18 +36,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "Postural Balance",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+      "term": "sEMG"
     },
     {
-      "term": "virtual reality"
+      "term": "balance"
     },
     {
       "term": "visual perturbation"
     },
     {
-      "term": "sEMG"
+      "term": "virtual reality"
     }
   ],
   "related_identifiers": [
@@ -85,7 +83,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "49cae9175e8697ce41416ea7cf23b7099a81ef38e1b4ba6cddaceb884cfe606f"
+  "source_hash": "bb3cdc9035249f5b4ff53846bc35cb2b029d0f2476e9764b6a8a4b33d4c5bc03"
 }
